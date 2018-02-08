@@ -13,4 +13,5 @@ You have several options available:
 * Abbreviation: will be displayed when there's little space available on screen, e.g. in the form `Update the Logbook`.
 * Status: can be "active" or "inactive". An inactive category won't be displayed in the live counter. You might want to edit this later if you decide to record the visits according to different user categories.
 * Level: a "primary" category is always displayed in the live counter, while a "secondary" category is hidden by default and you have to click on "Toggle secondary categories" in order to see it. This is useful to save space on screen if you seldom receive visits from a specific user category.
-* Note: you can write any comments you want for internal use in this fields.
+* Note: you can write any comments you want for internal use in this fields (e.g. "We deactivated this category on...").
+**Note**: You cannot delete a category after you've created it. You can only deactivate it.
