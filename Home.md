@@ -1,1 +1,1 @@
-Welcome to the logbook wiki!
+Welcome to the **Logbook** wiki!
