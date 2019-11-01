@@ -4,7 +4,7 @@ You can export the visits for a desired time period using the box "Export to CSV
 start_time | category | visits
 ---------- | -------- | ------
 2017-02-01 10:00:00 | Students | 9
-2017-02-01 10:00:00 | Facutly | 2
+2017-02-01 10:00:00 | Faculty | 2
 2017-02-01 11:00:00 | Students | 3
 2017-02-01 12:00:00 | Students | 12
 
